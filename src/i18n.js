@@ -43,7 +43,16 @@ const resources = {
             "food_shurbo": "Shurbo",
             "food_shurbo_desc": "Yumshoq go'sht va sabzavotlardan iborat to'yimli sho'rva.",
             "footer_text": "Tojikistonning boy merosi va go'zal tabiatini o'rganishda davom eting.",
-            "footer_copy": "© 2026 Tojikiston Portali. Barcha huquqlar himoyalangan."
+            "footer_copy": "© 2026 Tojikiston Portali. Barcha huquqlar himoyalangan.",
+            "nav_treasures": "Boyliklar",
+            "treasures_subtitle": "Milliy Iftixor",
+            "treasures_title": "Milliy Boyliklar",
+            "treasures_flag": "Davlat Bayrog'i",
+            "treasures_flag_desc": "Ozodlik, birdamlik va baxt-saodat ramzi.",
+            "treasures_emblem": "Davlat Gerbi",
+            "treasures_emblem_desc": "Suverenitet va xalq osoyishtaligi timsoli.",
+            "treasures_crafts": "Hunarmandchilik",
+            "treasures_crafts_desc": "Atlas, adras va zargarlik buyumlari - tojik xalqining ko'p asrlik merosi."
         }
     },
     uz: {
@@ -87,7 +96,16 @@ const resources = {
             "food_shurbo": "Shurbo",
             "food_shurbo_desc": "Yumshoq go'sht va sabzavotlardan iborat to'yimli sho'rva.",
             "footer_text": "Tojikistonning boy merosi va go'zal tabiatini o'rganishda davom eting.",
-            "footer_copy": "© 2026 Tojikiston Portali. Barcha huquqlar himoyalangan."
+            "footer_copy": "© 2026 Tojikiston Portali. Barcha huquqlar himoyalangan.",
+            "nav_treasures": "Boyliklar",
+            "treasures_subtitle": "Milliy Iftixor",
+            "treasures_title": "Milliy Boyliklar",
+            "treasures_flag": "Davlat Bayrog'i",
+            "treasures_flag_desc": "Ozodlik, birdamlik va baxt-saodat ramzi.",
+            "treasures_emblem": "Davlat Gerbi",
+            "treasures_emblem_desc": "Suverenitet va xalq osoyishtaligi timsoli.",
+            "treasures_crafts": "Hunarmandchilik",
+            "treasures_crafts_desc": "Atlas, adras va zargarlik buyumlari - tojik xalqining ko'p asrlik merosi."
         }
     },
     ru: {
@@ -131,7 +149,16 @@ const resources = {
             "food_shurbo": "Шурбо",
             "food_shurbo_desc": "Питательный суп из нежного мяса и овощей.",
             "footer_text": "Продолжайте изучать богатое наследие и прекрасную природу Таджикистана.",
-            "footer_copy": "© 2026 Портал Таджикистана. Все права защищены."
+            "footer_copy": "© 2026 Портал Таджикистана. Все права защищены.",
+            "nav_treasures": "Достояние",
+            "treasures_subtitle": "Национальная Гордость",
+            "treasures_title": "Национальные Сокровища",
+            "treasures_flag": "Государственный Флаг",
+            "treasures_flag_desc": "Символ свободы, единства и счастья.",
+            "treasures_emblem": "Государственный Герб",
+            "treasures_emblem_desc": "Символ суверенитеиа и благополучия народа.",
+            "treasures_crafts": "Ремесла",
+            "treasures_crafts_desc": "Атлас, адрас и ювелирные изделия - многовековое наследие таджикского народа."
         }
     }
 };
