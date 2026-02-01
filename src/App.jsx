@@ -9,10 +9,10 @@ import {
   ChevronRight, ArrowRight, Star, Palette
 } from 'lucide-react';
 
-const tajikRuralLife = "/src/assets/tajik_rural_life.png";
-const tajikPeople = "/src/assets/tajik_people_portrait.png";
-const tajikFood = "/src/assets/tajik_food_table.png";
-const tajikMountains = "/src/assets/tajik_mountains_landscape_retry.png";
+import tajikRuralLife from './assets/tajik_rural_life.png';
+import tajikPeople from './assets/tajik_people_portrait.png';
+import tajikFood from './assets/tajik_food_table.png';
+import tajikMountains from './assets/tajik_mountains_landscape_retry.png';
 
 const MotionSection = ({ children, className, id, style }) => (
   <motion.section
